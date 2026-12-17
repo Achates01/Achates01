@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 # Hi, I'm Sumit Singh 👋
 
-### Software Engineer | Full-Stack Developer | Founder at SoftData24
+### Software Engineer | Full-Stack Developer | 
 
 I am a Software Engineer passionate about building responsive web applications, scalable backend systems, and custom software solutions.
 
@@ -31,7 +31,8 @@ Currently, I am focused on developing software solutions through **SoftData24** 
 
 - 💻 Software Engineer with full-stack development experience.
 - 🌐 Building web applications and custom software solutions.
-- 🏢 Founder of [SoftData24](https://softdata24.com).
+
+[SoftData24](https://softdata24.com).
 - ⚙️ Experienced in frontend development, backend integration, and REST APIs.
 - 📚 Continuously learning modern technologies and software architecture.
 - 🤝 Open to Software Engineering opportunities and freelance collaborations.
