@@ -104,7 +104,7 @@ Repositories: https://github.com/Achates01?tab=repositories
 - 🌐 Website: https://softdata24.com
 - 💼 LinkedIn: https://www.linkedin.com/in/sumitbui01
 - 💻 GitHub: https://github.com/Achates01
-- 🚀 Portfolio: https://sumitbui.netlify.app
+- 🚀 Portfolio: https://achates01.netlify.app/
 
 **Open to:** Software Engineering opportunities, freelance projects, and professional collaborations.
 
